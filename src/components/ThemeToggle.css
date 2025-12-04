@@ -1,0 +1,28 @@
+.theme-toggle {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	padding: 10px 16px;
+	background: var(--card-bg);
+	color: var(--text-primary);
+	border: 2px solid var(--border-color);
+	border-radius: 12px;
+	font-size: 0.95rem;
+	font-weight: 500;
+	cursor: pointer;
+	transition: all 0.3s ease;
+}
+
+.theme-toggle:hover {
+	background: var(--accent-light);
+	transform: translateY(-2px);
+	box-shadow: var(--shadow);
+}
+
+.theme-toggle:active {
+	transform: translateY(0);
+}
+
+.theme-toggle svg {
+	flex-shrink: 0;
+}
